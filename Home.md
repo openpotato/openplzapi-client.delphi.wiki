@@ -1,6 +1,6 @@
 [OpenPLZ API](https://www.openplzapi.org/en/) is a open data project that makes a public street and postal code directory for Germany, Austria, Switzerland and Liechtenstein available via an open REST API interface. 
 
-The Delphi library provides easy access to the OpenPLZ API.
+This Delphi library provides easy access to the OpenPLZ API.
 
 ## Installation
 
